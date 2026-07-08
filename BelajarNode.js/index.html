@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List Terkoneksi Backend</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <div class="max-w-md mx-auto mt-10 p-6 bg-white rounded-lg shadow-xl">
+        <h1 class="text-2xl font-bold mb-4 text-center text-gray-800">My Tasks (Backend Connected)</h1>
+
+        <div class="flex gap-2 mb-6">
+            <input type="text" id="todo-input"
+                class="flex-1 border border-gray-300 rounded px-4 py-2 focus:outline-none focus:border-blue-500"
+                placeholder="Tambah tugas baru ke server...">
+            <button id="add-btn"
+                class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition duration-200">
+                Add
+            </button>
+        </div>
+
+        <ul id="todo-list" class="space-y-3"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
